@@ -11,6 +11,12 @@ This page documents the `Library` project, which provides the core model for rea
 - API usage examples
 - Best practices and pitfalls
 
+Credits for the Library:
+```
+Resident Evil 3: Nemesis – Save Game Hacking Guide
+by Shockproof_Jamo, Version 1.1, Updated 8 October 2009: https : //gamefaqs.gamespot.com/pc/431704-resident-evil-3-nemesis/faqs/36465
+```
+
 ## Overview
 
 `Library` is intentionally UI-agnostic and targets `netstandard2.0` so it can be referenced by different front-ends (WPF, WinUI, console tools, unit tests, etc.). Its responsibilities are:
